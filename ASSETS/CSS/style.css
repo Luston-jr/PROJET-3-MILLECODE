@@ -1,0 +1,129 @@
+body {
+  background-color: #f8f9fa;
+}
+.sidebar {
+  min-height: 100vh;
+  background-color: #0d6efd;
+  color: #fff;
+}
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+}
+.sidebar a:hover {
+  background-color: #0b5ed7;
+  border-radius: 5px;
+  padding-left: 10px;
+  transition: 0.3s;
+}
+.card {
+  border-radius: 15px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.testimonial-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.star {
+  color: #ffc107;
+}
+
+.service-card {
+  border-radius: 15px;
+}
+.service-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+}
+
+/* Bar chart avec images et animation */
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  height: 250px;
+  gap: 10px;
+  justify-content: space-around;
+  background: #e9ecef;
+  padding: 10px;
+  border-radius: 10px;
+}
+.bar {
+  width: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+.bar img {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+  height: 0;
+  transition: height 1s ease-out;
+}
+.bar.show img {
+  height: var(--bar-height);
+}
+.bar-label {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 0.8rem;
+}
+
+/* Pie chart avec animation */
+.pie-chart {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: auto;
+}
+.pie-chart img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  clip-path: circle(50%);
+  transform: rotate(0deg);
+  transition: transform 1.5s ease-out;
+}
+.pie-chart.show img:nth-child(1) {
+  transform: rotate(10deg);
+}
+.pie-chart.show img:nth-child(2) {
+  transform: rotate(-10deg);
+}
+
+.pie-legend {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 15px;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9rem;
+}
+.legend-color {
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+}
+
+.card-settings {
+  border-radius: 15px;
+}

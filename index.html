@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableau de bord - Agence de Voyage</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./ASSETS/CSS/style.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav
+          class="col-md-2 d-none d-md-block sidebar p-3 d-flex flex-column justify-content-between"
+        >
+          <div>
+            <h4 class="mb-4">VoyagePro</h4>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="index.html">🏠 Accueil</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="statistique.html">📊 Statistiques</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="services.html">✈️ Services</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="avis-clients.html">👥 Clients</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="parametres.html">⚙️ Paramètres</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Contenu principal -->
+        <main class="col-md-10 ms-sm-auto px-4">
+          <!-- Topbar -->
+          <div
+            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
+          >
+            <h2 class="h2">Tableau de bord</h2>
+
+            <!-- Dropdown Compte -->
+            <div class="dropdown">
+              <button
+                class="btn btn-primary dropdown-toggle"
+                type="button"
+                id="accountDropdown"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                👤 Compte
+              </button>
+              <ul
+                class="dropdown-menu dropdown-menu-end"
+                aria-labelledby="accountDropdown"
+              >
+                <li><a class="dropdown-item" href="#">Profil</a></li>
+                <li><a class="dropdown-item" href="#">Paramètres</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="#"
+                    >Se déconnecter</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Statistiques rapides -->
+          <div class="row mb-4">
+            <div class="col-md-3">
+              <div class="card shadow-sm p-3 text-center">
+                <h5>Réservations</h5>
+                <h3>1,245</h3>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm p-3 text-center">
+                <h5>Clients</h5>
+                <h3>780</h3>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm p-3 text-center">
+                <h5>Destinations</h5>
+                <h3>52</h3>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm p-3 text-center">
+                <h5>Revenus</h5>
+                <h3>45K €</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tableau des réservations -->
+          <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+              Dernières réservations
+            </div>
+            <div class="card-body">
+              <table class="table table-hover">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Destination</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Farah Okieh</td>
+                    <td>Arta</td>
+                    <td>02/09/2025</td>
+                    <td><span class="badge bg-success">Confirmée</span></td>
+                  </tr>
+                  <tr>
+                    <td>Ahmed K.</td>
+                    <td>galile</td>
+                    <td>01/09/2025</td>
+                    <td><span class="badge bg-warning">En attente</span></td>
+                  </tr>
+                  <tr>
+                    <td>Zahra Hosh</td>
+                    <td>obock</td>
+                    <td>30/08/2025</td>
+                    <td><span class="badge bg-danger">Annulée</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Section Clients -->
+          <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+              Nouveaux clients
+            </div>
+            <div class="card-body">
+              <ul class="list-group">
+                <li class="list-group-item">
+                  Souber Ali - inscrit le 01/09/2025
+                </li>
+                <li class="list-group-item">Soubane - inscrit le 30/08/2025</li>
+                <li class="list-group-item">
+                  Moussa Hamad - inscrit le 29/08/2025
+                </li>
+              </ul>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="./ASSETS/JS/bootstrap.min.js"></script>
+  </body>
+</html>

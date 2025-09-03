@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nos Services - VoyagePro</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./ASSETS/CSS/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav
+          class="col-md-2 d-none d-md-block sidebar p-3 d-flex flex-column justify-content-between"
+        >
+          <div>
+            <h4 class="mb-4">VoyagePro</h4>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="index.html">🏠 Accueil</a></li>
+              <li class="nav-item mb-2">
+                <a href="statistique.html">📊 Statistiques</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="services.html">✈️ Services</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="avis-clients.html">👥 Clients</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="parametres.html">⚙️ Paramètres</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Contenu principal -->
+        <main class="col-md-10 ms-sm-auto px-4">
+          <!-- Topbar -->
+          <div
+            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
+          >
+            <h2 class="h2">Nos Services</h2>
+
+            <!-- Dropdown Compte -->
+            <div class="dropdown">
+              <button
+                class="btn btn-primary dropdown-toggle"
+                type="button"
+                id="accountDropdown"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                👤 Compte
+              </button>
+              <ul
+                class="dropdown-menu dropdown-menu-end"
+                aria-labelledby="accountDropdown"
+              >
+                <li><a class="dropdown-item" href="#">Profil</a></li>
+                <li><a class="dropdown-item" href="#">Paramètres</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="#"
+                    >Se déconnecter</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Section Services -->
+          <section class="mb-5">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card service-card p-3 text-center">
+                  <div class="mb-3">
+                    <i class="bi bi-globe2" style="font-size: 2rem"></i>
+                  </div>
+                  <h5>Voyages sur mesure</h5>
+                  <p>
+                    Des itinéraires personnalisés pour vivre l'expérience
+                    parfaite.
+                  </p>
+                  <a href="#" class="text-primary">En savoir plus</a>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card service-card p-3 text-center">
+                  <div class="mb-3">
+                    <i class="bi bi-journal-text" style="font-size: 2rem"></i>
+                  </div>
+                  <h5>Réservation d'hôtels</h5>
+                  <p>Réservez facilement vos hôtels partout dans le monde.</p>
+                  <a href="#" class="text-primary">En savoir plus</a>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card service-card p-3 text-center">
+                  <div class="mb-3">
+                    <i class="bi bi-airplane" style="font-size: 2rem"></i>
+                  </div>
+                  <h5>Billets d'avion</h5>
+                  <p>Obtenez les meilleurs tarifs pour vos vols.</p>
+                  <a href="#" class="text-primary">En savoir plus</a>
+                </div>
+              </div>
+              <!-- autres services -->
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="./ASSETS/JS/bootstrap.min.js"></script>
+  </body>
+</html>

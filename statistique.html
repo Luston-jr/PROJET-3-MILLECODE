@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Statistiques - Agence de Voyage</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/bootstrap.min.css" />
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        min-height: 100vh;
+        background-color: #0d6efd;
+        color: #fff;
+      }
+      .sidebar a {
+        color: #fff;
+        text-decoration: none;
+      }
+      .sidebar a:hover {
+        background-color: #0b5ed7;
+        border-radius: 5px;
+        padding-left: 10px;
+        transition: 0.3s;
+      }
+
+      /* Cards */
+      .card {
+        border-radius: 15px;
+      }
+
+      /* Bar chart avec images et animation */
+      .bar-chart {
+        display: flex;
+        align-items: flex-end;
+        height: 250px;
+        gap: 10px;
+        justify-content: space-around;
+        background: #e9ecef;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .bar {
+        width: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+      }
+      .bar img {
+        width: 100%;
+        border-radius: 5px 5px 0 0;
+        height: 0;
+        transition: height 1s ease-out;
+      }
+      .bar.show img {
+        height: var(--bar-height);
+      }
+      .bar-label {
+        text-align: center;
+        margin-top: 5px;
+        font-size: 0.8rem;
+      }
+
+      /* Pie chart avec animation */
+      .pie-chart {
+        position: relative;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: auto;
+      }
+      .pie-chart img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        clip-path: circle(50%);
+        transform: rotate(0deg);
+        transition: transform 1.5s ease-out;
+      }
+      .pie-chart.show img:nth-child(1) {
+        transform: rotate(10deg);
+      }
+      .pie-chart.show img:nth-child(2) {
+        transform: rotate(-10deg);
+      }
+
+      .pie-legend {
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 15px;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.9rem;
+      }
+      .legend-color {
+        width: 15px;
+        height: 15px;
+        border-radius: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav class="col-md-2 d-none d-md-block sidebar p-3">
+          <h4 class="mb-4">VoyagePro</h4>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+              <a href="index.html">🏠 Accueil</a>
+            </li>
+            <li class="nav-item mb-2">
+              <a href="statistique.html">📊 Statistiques</a>
+            </li>
+            <li class="nav-item mb-2">
+              <a href="services.html">✈️ Services</a>
+            </li>
+            <li class="nav-item mb-2">
+              <a href="avis-clients.html">👥 Clients</a>
+            </li>
+            <li class="nav-item mb-2">
+              <a href="parametres.html">⚙️ Paramètres</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Contenu principal -->
+        <main class="col-md-10 ms-sm-auto px-4">
+          <!-- Topbar -->
+          <div
+            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
+          >
+            <h2 class="h2">Statistiques</h2>
+            <!-- Menu compte en bas -->
+            <div class="dropdown mt-3">
+              <button
+                class="btn btn-primary w-100 dropdown-toggle"
+                type="button"
+                id="accountMenu"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                👤 Compte
+              </button>
+              <ul class="dropdown-menu" aria-labelledby="accountMenu">
+                <li><a class="dropdown-item" href="#">Profil</a></li>
+                <li><a class="dropdown-item" href="#">Paramètres</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="#"
+                    >Se déconnecter</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Graphiques -->
+          <div class="row">
+            <!-- Bar chart -->
+            <div class="col-md-8 mb-4">
+              <div class="card shadow-sm p-3">
+                <h5 class="card-title">Réservations mensuelles</h5>
+                <div class="bar-chart">
+                  <div class="bar" style="--bar-height: 120px">
+                    <img
+                      src="https://tse2.mm.bing.net/th/id/OIP.09KnMlu3G0v6MZlBPQDwvQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    />
+                    <div class="bar-label">Jan</div>
+                  </div>
+                  <div class="bar" style="--bar-height: 90px">
+                    <img
+                      src="https://tse2.mm.bing.net/th/id/OIP.09KnMlu3G0v6MZlBPQDwvQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    />
+                    <div class="bar-label">Fév</div>
+                  </div>
+                  <div class="bar" style="--bar-height: 150px">
+                    <img
+                      src="https://tse2.mm.bing.net/th/id/OIP.09KnMlu3G0v6MZlBPQDwvQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    />
+                    <div class="bar-label">Mar</div>
+                  </div>
+                  <div class="bar" style="--bar-height: 200px">
+                    <img
+                      src="https://tse2.mm.bing.net/th/id/OIP.09KnMlu3G0v6MZlBPQDwvQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    />
+                    <div class="bar-label">Avr</div>
+                  </div>
+                  <div class="bar" style="--bar-height: 180px">
+                    <img
+                      src="https://tse2.mm.bing.net/th/id/OIP.09KnMlu3G0v6MZlBPQDwvQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                    />
+                    <div class="bar-label">Mai</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pie chart -->
+            <div class="col-md-4 mb-4">
+              <div class="card shadow-sm p-3 text-center">
+                <h5 class="card-title">Répartition annuelle</h5>
+                <div class="pie-chart">
+                  <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.HyaGga1Y3pA7r2E31KSiSQHaHa?r=0&w=1024&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+                  />
+                  <img
+                    src="https://tse3.mm.bing.net/th/id/OIP.HyaGga1Y3pA7r2E31KSiSQHaHa?r=0&w=1024&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+                  />
+                </div>
+                <div class="pie-legend">
+                  <div class="legend-item">
+                    <div
+                      class="legend-color"
+                      style="background-color: #0d6efd"
+                    ></div>
+                    1er semestre
+                  </div>
+                  <div class="legend-item">
+                    <div
+                      class="legend-color"
+                      style="background-color: #6c757d"
+                    ></div>
+                    2ème semestre
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-3 mt-4">
+      <div class="container">
+        <small>&copy; 2025 VoyagePro. Tous droits réservés.</small>
+      </div>
+    </footer>
+
+    <script src="./ASSETS/JS/bootstrap.bundle.min.js"></script>
+    <script>
+      // Déclenche l'animation des barres et du circulaire
+      window.addEventListener("load", () => {
+        document
+          .querySelectorAll(".bar")
+          .forEach((bar) => bar.classList.add("show"));
+        document.querySelector(".pie-chart").classList.add("show");
+      });
+    </script>
+  </body>
+</html>

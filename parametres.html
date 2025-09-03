@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paramètres - VoyagePro</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav
+          class="col-md-2 d-none d-md-block sidebar p-3 d-flex flex-column justify-content-between"
+        >
+          <div>
+            <h4 class="mb-4">VoyagePro</h4>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2"><a href="index.html">🏠 Accueil</a></li>
+              <li class="nav-item mb-2">
+                <a href="statistique.html">📊 Statistiques</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="services.html">✈️ Services</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="avis-clients.html">👥 Clients</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="parametres.html" class="active">⚙️ Paramètres</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Contenu principal -->
+        <main class="col-md-10 ms-sm-auto px-4">
+          <!-- Topbar -->
+          <div
+            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
+          >
+            <h2 class="h2">Paramètres</h2>
+
+            <!-- Dropdown Compte -->
+            <div class="dropdown">
+              <button
+                class="btn btn-primary dropdown-toggle"
+                type="button"
+                id="accountDropdown"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                👤 Compte
+              </button>
+              <ul
+                class="dropdown-menu dropdown-menu-end"
+                aria-labelledby="accountDropdown"
+              >
+                <li><a class="dropdown-item" href="#">Profil</a></li>
+                <li><a class="dropdown-item" href="#">Paramètres</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="#"
+                    >Se déconnecter</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Section Paramètres -->
+          <div class="row g-4">
+            <!-- Personnalisation -->
+            <div class="col-md-6">
+              <div class="card card-settings shadow-sm p-3">
+                <h5 class="mb-3">🎨 Personnalisation du Dashboard</h5>
+                <form>
+                  <div class="mb-3">
+                    <label for="siteTitle" class="form-label"
+                      >Titre du site</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="siteTitle"
+                      placeholder="VoyagePro Dashboard"
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="logoUpload" class="form-label"
+                      >Logo du site</label
+                    >
+                    <input type="file" class="form-control" id="logoUpload" />
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Thème</label>
+                    <select class="form-select">
+                      <option>Clair</option>
+                      <option>Sombre</option>
+                      <option>Automatique</option>
+                    </select>
+                  </div>
+                  <button class="btn btn-primary">💾 Sauvegarder</button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Gestion contenus -->
+            <div class="col-md-6">
+              <div class="card card-settings shadow-sm p-3">
+                <h5 class="mb-3">📂 Gestion des contenus</h5>
+                <p>
+                  Ajouter, modifier ou supprimer des contenus visibles dans le
+                  tableau de bord.
+                </p>
+                <button class="btn btn-outline-primary mb-2 w-100">
+                  + Ajouter un service
+                </button>
+                <button class="btn btn-outline-primary mb-2 w-100">
+                  + Ajouter un avis client
+                </button>
+                <button class="btn btn-outline-primary w-100">
+                  + Ajouter une statistique
+                </button>
+              </div>
+            </div>
+
+            <!-- Gestion utilisateurs -->
+            <div class="col-md-12">
+              <div class="card card-settings shadow-sm p-3">
+                <h5 class="mb-3">👥 Gestion des utilisateurs</h5>
+                <table class="table table-hover align-middle">
+                  <thead>
+                    <tr>
+                      <th>Nom</th>
+                      <th>Email</th>
+                      <th>Rôle</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Nour Houmed</td>
+                      <td>nour@example.com</td>
+                      <td>Admin</td>
+                      <td>
+                        <button class="btn btn-sm btn-warning">Modifier</button>
+                        <button class="btn btn-sm btn-danger">Supprimer</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Sowzan</td>
+                      <td>sow@example.com</td>
+                      <td>Utilisateur</td>
+                      <td>
+                        <button class="btn btn-sm btn-warning">Modifier</button>
+                        <button class="btn btn-sm btn-danger">Supprimer</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <button class="btn btn-outline-success">
+                  + Ajouter un utilisateur
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="./ASSETS/JS/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
